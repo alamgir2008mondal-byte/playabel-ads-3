@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JR ALAMGIR vs ROHAN - Playable Ad</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Particles -->
+<div id="particles"></div>
+
+<!-- Screen 1 -->
+<div class="screen" id="screen1">
+
+    <h1 class="title">
+        👑 JR ALAMGIR 👑
+    </h1>
+
+    <p class="subtitle">
+        Can You Beat Rohan?
+    </p>
+
+    <button class="play-btn" onclick="startGame()">
+        PLAY
+    </button>
+
+</div>
+
+<!-- Screen 2 -->
+<div class="screen hidden" id="screen2">
+
+    <h2 class="tutorial">
+        Tap Rock To Win!
+    </h2>
+
+    <div class="moves">
+
+        <button
+        class="move rock"
+        onclick="playRock()">
+            ✊
+        </button>
+
+        <button class="move dim">
+            ✋
+        </button>
+
+        <button class="move dim">
+            ✌️
+        </button>
+
+    </div>
+
+</div>
+
+<!-- Screen 3 -->
+<div class="screen hidden" id="screen3">
+
+    <h1 id="countdown">
+        3
+    </h1>
+
+    <div class="battle">
+
+        <span id="playerMove">
+            ✊
+        </span>
+
+        <span class="vs">
+            VS
+        </span>
+
+        <span id="enemyMove">
+            ✌️
+        </span>
+
+    </div>
+
+</div>
+
+<!-- Screen 4 -->
+<div class="screen hidden" id="screen4">
+
+    <div class="trophy">
+        🏆
+    </div>
+
+    <h1 class="winner">
+        ALAMGIR WINS!
+    </h1>
+
+    <div class="score-box">
+
+        <div>
+            Alamgir:
+            <span id="score1">1</span>
+        </div>
+
+        <div>
+            Rohan:
+            <span id="score2">0</span>
+        </div>
+
+    </div>
+
+    <button
+    class="next-btn"
+    onclick="showCTA()">
+        NEXT
+    </button>
+
+</div>
+
+<!-- Final CTA -->
+<div class="screen hidden" id="screen5">
+
+    <h1 class="cta-title">
+        Play Full Game Now!
+    </h1>
+
+    <button class="cta-btn">
+        PLAY NOW
+    </button>
+
+    <button class="install-btn">
+        INSTALL
+    </button>
+
+    <div class="arrow">
+        ⬇️
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
